@@ -1,36 +1,60 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Модуль создания товара
 
-## Getting Started
+Этот проект — реализация формы создания товара для маркетплейса на React / Next.js.
+Он включает чистый UI на `shadcn/ui`, валидацию формы через `zod` и моковые AI-помощники для SEO и подбора категории.
 
-First, run the development server:
+## Возможности
+
+- **Многошаговая форма**: структурированные разделы для основной информации, цен, описаний, SEO и локации.
+- **Валидация в реальном времени**: встроенная проверка полей с использованием Zod.
+- **Умные AI-помощники**:
+  - Автоматически генерируют SEO-заголовки/описания/ключевые слова по названию товара.
+  - Предлагают ID категории на основе названия товара.
+  - Улучшают текст описания товара в один клик.
+- **Интеграция с API**: отправка данных в указанный CRM endpoint.
+- **Адаптивный дизайн**: мобильная верстка с закрепленной панелью действий.
+
+## Технологический стек
+
+- **Next.js 14+** (App Router)
+- **TypeScript**
+- **Tailwind CSS**
+- **shadcn/ui** (Form, Card, Input, Select и т.д.)
+- **React Hook Form** + **Zod**
+- **Sonner** (toast-уведомления)
+- **Lucide React** (иконки)
+
+## Быстрый старт
+
+Сначала запустите сервер разработки:
 
 ```bash
 npm run dev
-# or
+# или
 yarn dev
-# or
+# или
 pnpm dev
-# or
+# или
 bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Откройте [http://localhost:3000](http://localhost:3000) в браузере, чтобы увидеть результат.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Вы можете начать редактировать страницу, изменяя `app/page.tsx`. Страница автоматически обновляется при изменении файла.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Этот проект использует [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) для автоматической оптимизации и загрузки [Geist](https://vercel.com/font) — нового семейства шрифтов от Vercel.
 
-## Learn More
+## Дополнительные ресурсы
 
-To learn more about Next.js, take a look at the following resources:
+Чтобы узнать больше о Next.js, ознакомьтесь со следующими материалами:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- [Документация Next.js](https://nextjs.org/docs) — возможности Next.js и API.
+- [Learn Next.js](https://nextjs.org/learn) — интерактивный туториал по Next.js.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Вы также можете посмотреть [репозиторий Next.js на GitHub](https://github.com/vercel/next.js) — обратная связь и вклад приветствуются!
 
-## Deploy on Vercel
+## Деплой на Vercel
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Самый простой способ задеплоить приложение Next.js — использовать [платформу Vercel](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) от создателей Next.js.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Подробнее смотрите в [документации по деплою Next.js](https://nextjs.org/docs/app/building-your-application/deploying).
